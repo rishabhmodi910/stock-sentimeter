@@ -1,0 +1,9 @@
+# Financial news agencies and media outlets (one per line, without @)
+# These accounts will be classified as "news" sources in the report.
+# Lines starting with # are ignored.
+moneycontrolcom
+NDTVProfitIndia
+ETNOWlive
+ETMarkets
+CNBCTV18Live
+livemint

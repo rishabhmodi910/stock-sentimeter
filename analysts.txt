@@ -1,0 +1,14 @@
+# Professional investment advisors, research analysts, and research firms (one per line, without @)
+# These accounts will be classified as "research" sources.
+# Their collective sentiment is highlighted as the "Analyst Recommendation" in the report.
+# Lines starting with # are ignored.
+PLIndiaOnline
+AngelOne
+Sudarshan4India
+PrakashGaba
+P_diwan
+MotilalOswalLtd
+hdfcsec
+ICICI_Direct
+TejiMandiApp
+Rajesh_Satpute
